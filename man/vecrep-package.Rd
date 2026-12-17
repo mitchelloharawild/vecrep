@@ -6,6 +6,8 @@
 \alias{vecrep-package}
 \title{vecrep: Replication of Numeric Vectors Via ALTREP}
 \description{
+\if{html}{\figure{logo.svg}{options: style='float: right' alt='logo' width='120'}}
+
 Replicates numeric vectors using R's ALTREP framework, avoiding unnecessary memory allocation. When a numeric vector is repeated many times, only a reference to the original data is stored rather than copying the full expanded replicates into memory. The expanded data is only materialised if it is modified, making repeated vectors cheap to create and pass around. This is particularly useful when working with large repeated sequences, such as replicated index vectors, simulation inputs, or repeated reference values in data pipelines.
 }
 \seealso{

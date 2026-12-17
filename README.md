@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# vecrep
+# vecrep <a href="https://pkg.mitchelloharawild.com/vecrep/"><img src="man/figures/logo.svg" align="right" height="139" alt="vecrep website" /></a>
 
 <!-- badges: start -->
 

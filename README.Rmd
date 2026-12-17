@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# vecrep
+# vecrep <a href="https://pkg.mitchelloharawild.com/vecrep/"><img src="man/figures/logo.svg" align="right" height="139" alt="vecrep website" /></a>
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/mitchelloharawild/vecrep/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mitchelloharawild/vecrep/actions/workflows/R-CMD-check.yaml)
