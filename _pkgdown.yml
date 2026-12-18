@@ -1,4 +1,11 @@
 url: ~
 template:
+  opengraph:
+    image:
+      src: pkgdown/social-card.png
+      alt: "The vecrep hex sticker"
+    twitter:
+      creator: "@mitchoharawild"
+      card: summary
   bootstrap: 5
 
